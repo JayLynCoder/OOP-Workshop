@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.charactersystem.controller.ViewCharacterController"
+            prefHeight="366.0" prefWidth="404.0">
+   <children>
+      <Label layoutX="14.0" layoutY="14.0" text="Character Information">
+         <font>
+            <Font name="Fira Code Medium" size="24.0" />
+         </font>
+      </Label>
+      <Label fx:id="nameLabel" layoutX="22.0" layoutY="56.0" text="Name:"/>
+      <Label fx:id="fandomLabel" layoutX="22.0" layoutY="89.0" text="Fandom:"/>
+      <Label fx:id="birthdayLabel" layoutX="22.0" layoutY="123.0" text="Birthday:"/>
+      <Label fx:id="statusLabel" layoutX="22.0" layoutY="156.0" text="Status:"/>
+      <Label fx:id="funfactLabel" layoutX="22.0" layoutY="189.0" text="Funfact:"/>
+      <Button layoutX="160.0" layoutY="250.0" text="Close" onAction="#handleClose"/>
+   </children>
+</AnchorPane>

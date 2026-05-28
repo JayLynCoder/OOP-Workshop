@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane prefHeight="347.0" prefWidth="400" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/17.0.12" fx:controller="com.example.charactersystem.controller.EditCharacterController">
+
+    <children>
+        <Label layoutX="150" layoutY="20" text="Edit Character" />
+
+        <Label layoutX="30" layoutY="60" text="Name:" />
+        <TextField fx:id="nameField" layoutX="120" layoutY="55" />
+
+        <Label layoutX="30" layoutY="100" text="Fandom:" />
+        <TextField fx:id="fandomField" layoutX="120" layoutY="95" />
+
+        <Label layoutX="30" layoutY="140" text="Birthday:" />
+        <TextField fx:id="birthdayField" layoutX="120" layoutY="135" />
+
+        <Label layoutX="30" layoutY="180" text="Status:" />
+        <TextField fx:id="statusField" layoutX="120" layoutY="175" />
+
+        <Label layoutX="30" layoutY="220" text="Funfact:" />
+        <TextArea fx:id="funfactArea" layoutX="120" layoutY="215" prefHeight="60" prefWidth="200" />
+
+        <Button layoutX="345.0" layoutY="307.0" onAction="#handleSave" text="Save" />
+    </children>
+</AnchorPane>

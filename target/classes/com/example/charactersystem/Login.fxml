@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.example.charactersystem.controller.LoginController"
+            prefHeight="354.0" prefWidth="358.0" style="-fx-border-radius: 10;">
+
+    <children>
+        <Label layoutX="13.0" layoutY="14.0" text="Character Management System">
+            <font><Font name="Fira Code Medium" size="20.0"/></font>
+        </Label>
+
+        <Label layoutX="151.0" layoutY="62.0" text="LOGIN">
+            <font><Font name="Fira Code Medium" size="18.0"/></font>
+        </Label>
+
+        <Label layoutX="24.0" layoutY="100.0" text="Username:"/>
+        <TextField fx:id="usernameField" layoutX="26.0" layoutY="126.0" prefWidth="307.0"/>
+
+        <Label layoutX="26.0" layoutY="174.0" text="Password:"/>
+        <PasswordField fx:id="passwordField" layoutX="26.0" layoutY="200.0" prefWidth="307.0"/>
+
+        <Button layoutX="139.0" layoutY="257.0" text="Login" onAction="#handleLogin"/>
+    </children>
+</AnchorPane>
